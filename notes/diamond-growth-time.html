@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A worked estimate of growth time for a 0.5 mm NV diamond plate, with the assumptions listed.">
+  <title>How long does it take to grow a diamond sensor? | Shannon Street</title>
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span>Shannon</span> Street</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#notes">Notes</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap"><article class="article">
+    <h1>How long does it take to grow a diamond sensor?</h1>
+    <p class="date">Jon Hauk, <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p>Growing a full 0.5 mm plate would take about three days at a published growth rate. Growing only a thin sensing layer on a diamond you already have would take about two hours. These are estimates from arithmetic. I haven't grown anything.</p>
+
+    <h2>Why 0.5 mm</h2>
+    <p>A <a href="https://www.ised-isde.canada.ca/site/innovative-solutions-canada/en/strengthening-canadas-nitrogen-vacancy-diamond-capability-challenge">federal challenge on NV diamond</a> asks for plates 0.5 mm thick, with an active area between 1 and 5 mm on each side. That makes it a useful target to work from.</p>
+
+    <h2>The calculation</h2>
+    <p>Start with the finished thickness. Subtract the part of the original diamond you keep, then add whatever polishing will remove. That is how much you have to grow. Divide by the growth rate to get hours.</p>
+    <p class="formula">hours = (finished − kept + polished away) ÷ growth rate</p>
+    <p>For the rate I used 6.6 µm per hour, from <a href="https://www.sciencedirect.com/science/article/abs/pii/S092596352200022X">a 2022 paper</a> on diamond films with aligned NV centres.</p>
+    <div class="table" tabindex="0" role="region" aria-label="Growth time estimates">
+      <table>
+        <caption>Growth time at a constant 6.6 µm per hour</caption>
+        <thead><tr><th scope="col">Route</th><th scope="col" class="num">Grown</th><th scope="col" class="num">Time</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Full plate, nothing kept</th><td class="num">500 µm</td><td class="num">75.8 h</td></tr>
+          <tr><th scope="row">10 µm layer, no polishing</th><td class="num">10 µm</td><td class="num">1.5 h</td></tr>
+          <tr><th scope="row">10 µm layer, 5 µm polished away</th><td class="num">15 µm</td><td class="num">2.3 h</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>In the thin layer case, polishing off 5 µm adds half again to the growth time. On a full plate, the same 5 µm adds only 1%.</p>
+
+    <h2>What could make this wrong</h2>
+    <ul>
+      <li>The published rate is for a film. Holding it for three days across a full plate is my extrapolation.</li>
+      <li>I assumed the diamond grows evenly. If the middle grows faster than the edges, you have to grow extra and polish it flat.</li>
+      <li>Setup, polishing, failed runs, testing and any later step to create NV centres aren't included.</li>
+      <li>Fast growth says nothing about quality. The layer still has to perform as a sensor, and only a measurement can show that.</li>
+    </ul>
+
+    <h2>What I take from it</h2>
+    <p>The thin layer is the cheaper route to test first, if a thin layer gives enough signal for the job. That is the question I'd want answered before booking lab time.</p>
+    <p>If you grow diamond and one of these assumptions looks off, <a href="mailto:j.n.hauk@gmail.com?subject=Diamond%20growth%20note">please tell me which one</a>.</p>
+  </article></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Shannon Street is a trade name of 2869499 Alberta Ltd., Edmonton, Alberta.</p>
+      <p><a href="../privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
