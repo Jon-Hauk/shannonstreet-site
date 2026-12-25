@@ -10,7 +10,6 @@ Static site for shannonstreet.ca. No scripts and no build step. Open `index.html
 
 State what was calculated, what was measured and what could be wrong. Link every outside number to its source.
 
-`tools/nv-fit.mjs` runs the fit in the diamond strain note and `tools/fit-figure.mjs` draws its graph.
 `node tools/burn-logo.mjs OUT_DIR` turns `assets/logo.webp` into the burning logo (needs ffmpeg); copy its three files into `assets/`.
 `node tools/serve.mjs` previews the site at http://localhost:4178.
 
