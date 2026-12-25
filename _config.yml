@@ -1,5 +1,7 @@
 # If GitHub Pages hosts this, keep repo-only files out of the published site.
 exclude:
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
   - tests/
   - tools/
