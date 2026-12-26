@@ -1,6 +1,6 @@
 # Rules for bots working on this site
 
-This is the Shannon Street site, shannonstreet.ca. Blog posts here are called notes.
+This is the Shannon Street site, shannonstreet.ca. Blog posts here are called notes. Shannon Street is for carbon materials science. If a topic isn't about carbon materials, ask Jon before drafting a note.
 
 - A push to `main` goes live. Work on a branch, show Jon the draft, and don't push to `main` until he says so.
 - This repo is public, and so is every branch. Don't push a draft Jon hasn't seen, and never commit confidential or private material. If you aren't sure something can be public, ask him.
