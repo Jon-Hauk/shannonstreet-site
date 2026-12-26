@@ -84,7 +84,7 @@ tr > :last-child { padding-right: 0; }
 
 @media (min-width: 52rem) {
   .hero { grid-template-columns: 1fr 1.35fr; gap: 2.5rem; align-items: center; padding-block: 2.5rem 4rem; }
-  .pair { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .pair { grid-template-columns: repeat(2, 1fr); gap: 4rem; }
   .notes li { grid-template-columns: 10rem 1fr; }
   .notes .date { padding-top: .15rem; }
 }
