@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How stray defects shorten the signal of an NV diamond sensor, estimated from published constants.">
+  <title>How much do extra defects hurt a diamond sensor? | Shannon Street</title>
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span>Shannon</span> Street</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#notes">Notes</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap"><article class="article">
+    <h1>How much do extra defects hurt a diamond sensor?</h1>
+    <p class="date">Jon Hauk, <time datetime="2026-12-28">December 28, 2026</time></p>
+    <p>It depends on the diamond. In ordinary diamond with little nitrogen, stray defects barely matter, because the carbon itself already limits the signal. In purified diamond, the same defects can cost most of it.</p>
+    <p>These are estimates from a published formula. I haven't measured a diamond, and nobody has independently reviewed this note.</p>
+
+    <h2>What gets shorter</h2>
+    <p>An NV centre is a nitrogen atom next to a gap in the diamond. It senses magnetic fields through its spin. Other spins nearby blur that signal, and the time it lasts is called T2*. For measuring steady fields, longer is generally better.</p>
+    <p>Three sources of blur matter here: leftover nitrogen, carbon-13, which makes up about 1% of natural carbon, and other defects. Adding nitrogen by firing it into the diamond can create those other defects. In <a href="https://arxiv.org/abs/1309.4316">one 2013 study</a>, the authors estimated about 3 spins for each nitrogen ion at 800 °C, and less than 1 at 1000 °C or hotter. That count includes every spin they could detect, not only damage.</p>
+    <div class="table" tabindex="0" role="region" aria-label="Signal time by nitrogen level and extra defects">
+      <table>
+        <caption>Longest signal time (T2*) in microseconds (my estimate)</caption>
+        <thead><tr><th scope="col">Nitrogen, and extra defects</th><th scope="col" class="num">Ordinary diamond</th><th scope="col" class="num">Purified diamond</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 ppm, none</th><td class="num">0.85</td><td class="num">9.9</td></tr>
+          <tr><th scope="row">1 ppm, two per nitrogen</th><td class="num">0.73</td><td class="num">3.3</td></tr>
+          <tr><th scope="row">10 ppm, none</th><td class="num">0.48</td><td class="num">0.99</td></tr>
+          <tr><th scope="row">10 ppm, two per nitrogen</th><td class="num">0.24</td><td class="num">0.33</td></tr>
+          <tr><th scope="row">50 ppm, none</th><td class="num">0.16</td><td class="num">0.20</td></tr>
+          <tr><th scope="row">50 ppm, two per nitrogen</th><td class="num">0.06</td><td class="num">0.07</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>At 1 ppm of nitrogen, two extra defects per nitrogen shorten the signal by about 15% in ordinary diamond and by two thirds in purified diamond. At 50 ppm, purifying the carbon helps only a little, because nitrogen and defects set the limit.</p>
+
+    <h2>The calculation</h2>
+    <p>Each source adds to the rate at which the signal fades:</p>
+    <p class="formula">1 ÷ T2* = 101 × (nitrogen + extra defects) + 0.100 × carbon-13</p>
+    <p>Amounts are in parts per million and the rate is per millisecond. The constants come from <a href="https://arxiv.org/abs/1903.08176">a 2020 review by Barry and others</a> (Eqs. 18, 22 and 24, and Section III.F). It gives 101 ± 12 for nitrogen, about 0.100 for carbon-13, and 10,700 ppm of carbon-13 in natural diamond. For purified diamond I set carbon-13 to zero.</p>
+    <p>The two sides balance at about 10.6 ppm of nitrogen and defects combined. Below that, carbon-13 is the bigger problem in ordinary diamond. Above it, nitrogen and defects are.</p>
+
+    <h2>What could make this wrong</h2>
+    <ul>
+      <li>I assumed an extra defect blurs the signal as much as a nitrogen atom does. I haven't found a measurement that confirms it.</li>
+      <li>"Two per nitrogen" is an example. The real number depends on how the diamond was made and heated.</li>
+      <li>I left out strain, temperature drift and uneven magnetic fields, so a real signal would be shorter than these figures.</li>
+      <li>The constant for nitrogen is uncertain by about 12%. For carbon-13, the review also quotes a theoretical value of about 0.057, a little over half the one I used.</li>
+      <li>The formula assumes the spins are spread evenly. A thin layer near the surface may not behave that way.</li>
+    </ul>
+
+    <h2>What I take from it</h2>
+    <p>Paying for purified carbon only makes sense if the nitrogen and the leftover defects are low too. So the first thing I'd want measured on a sample is its total spin count, not only its nitrogen.</p>
+    <p>If you measure diamond and one of these assumptions looks off, <a href="mailto:j.n.hauk@gmail.com?subject=Diamond%20defects%20note">please tell me which one</a>.</p>
+  </article></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Shannon Street is a trade name of 2869499 Alberta Ltd., Edmonton, Alberta.</p>
+      <p><a href="../privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
